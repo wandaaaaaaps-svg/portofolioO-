@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Pink Boutique</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>Pink Boutique</h1>
+                </div>
+                <div class="nav-menu" id="navMenu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="shop.html" class="nav-link active">Shop</a>
+                    <a href="about.html" class="nav-link">Tentang Kami</a>
+                    <a href="contact.html" class="nav-link">Kontak</a>
+                </div>
+                <div class="nav-icons">
+                    <a href="cart.html" class="cart-icon">
+                        <span class="icon">🛍️</span>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Koleksi Kami</h1>
+            <p>Temukan pakaian impianmu di sini</p>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop-section">
+        <div class="container">
+            <div class="shop-layout">
+                <!-- Sidebar Filter -->
+                <aside class="shop-sidebar">
+                    <div class="filter-section">
+                        <h3>Filter</h3>
+                        
+                        <div class="filter-group">
+                            <h4>Kategori</h4>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="all" checked>
+                                <span>Semua</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="dress">
+                                <span>Dress Pink</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="cardigan">
+                                <span>Cardigan Pink</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="vest">
+                                <span>Vest Pink</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="rok">
+                                <span>Rok Rampel</span>
+                            </label>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4>Harga</h4>
+                            <label class="filter-option">
+                                <input type="radio" name="price" value="all" checked>
+                                <span>Semua Harga</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="price" value="0-100000">
+                                <span>Di bawah Rp 100.000</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="price" value="100000-200000">
+                                <span>Rp 100.000 - Rp 200.000</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="price" value="200000-300000">
+                                <span>Rp 200.000 - Rp 300.000</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="price" value="300000-999999">
+                                <span>Di atas Rp 300.000</span>
+                            </label>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4>Warna</h4>
+                            <label class="filter-option">
+                                <input type="checkbox" name="color" value="all" checked>
+                                <span>Semua Warna</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="color" value="soft-pink">
+                                <span>Soft Pink</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="color" value="baby-pink">
+                                <span>Baby Pink</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="color" value="dusty-rose">
+                                <span>Dusty Rose</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="color" value="white">
+                                <span>White</span>
+                            </label>
+                        </div>
+
+                        <button class="btn btn-secondary btn-block" id="resetFilter">Reset Filter</button>
+                    </div>
+                </aside>
+
+                <!-- Products Grid -->
+                <div class="shop-content">
+                    <div class="shop-toolbar">
+                        <p class="product-count"><span id="productCount">0</span> produk ditemukan</p>
+                        <select id="sortSelect" class="sort-select">
+                            <option value="default">Urutkan</option>
+                            <option value="price-low">Harga: Rendah ke Tinggi</option>
+                            <option value="price-high">Harga: Tinggi ke Rendah</option>
+                            <option value="name">Nama: A-Z</option>
+                        </select>
+                    </div>
+
+                    <div class="product-grid" id="productGrid">
+                        <!-- Products will be loaded by JavaScript -->
+                    </div>
+
+                    <div id="noProducts" class="no-products" style="display: none;">
+                        <p>Tidak ada produk yang sesuai dengan filter Anda</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Pink Boutique</h3>
+                    <p>Menemani perempuan tampil percaya diri dengan pakaian yang trending dan terjangkau</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">Tentang Kami</a></li>
+                        <li><a href="contact.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Hubungi Kami</h4>
+                    <ul>
+                        <li>📧 hello@pinkboutique.com</li>
+                        <li>📱 +62 812-3456-7890</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">TikTok</a>
+                        <a href="#" class="social-link">Shopee</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Pink Boutique. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

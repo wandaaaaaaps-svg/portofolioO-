@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Pink Boutique</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>Pink Boutique</h1>
+                </div>
+                <div class="nav-menu" id="navMenu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="shop.html" class="nav-link">Shop</a>
+                    <a href="about.html" class="nav-link">Tentang Kami</a>
+                    <a href="contact.html" class="nav-link active">Kontak</a>
+                </div>
+                <div class="nav-icons">
+                    <a href="cart.html" class="cart-icon">
+                        <span class="icon">🛍️</span>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Hubungi Kami</h1>
+            <p>Kami siap membantu Anda</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-layout">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h2>Kirim Pesan</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" name="name" required placeholder="Masukkan nama Anda">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="nama@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Nomor Telepon</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+62 812-3456-7890">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subjek</label>
+                            <input type="text" id="subject" name="subject" required placeholder="Subjek pesan">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Tulis pesan Anda di sini..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Kirim Pesan</button>
+                    </form>
+                    <div id="formMessage" class="form-message" style="display: none;"></div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info-wrapper">
+                    <h2>Informasi Kontak</h2>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p>hello@pinkboutique.com</p>
+                                <p>support@pinkboutique.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div class="contact-details">
+                                <h3>WhatsApp</h3>
+                                <p>+62 812-3456-7890</p>
+                                <a href="https://wa.me/6281234567890" class="btn btn-secondary btn-small" target="_blank">Chat WhatsApp</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h3>Alamat</h3>
+                                <p>Jl. Fashion Boulevard No. 123</p>
+                                <p>Jakarta Selatan, DKI Jakarta 12345</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🕐</div>
+                            <div class="contact-details">
+                                <h3>Jam Operasional</h3>
+                                <p>Senin - Jumat: 09.00 - 18.00 WIB</p>
+                                <p>Sabtu: 09.00 - 15.00 WIB</p>
+                                <p>Minggu: Tutup</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="social-media-section">
+                        <h3>Ikuti Kami</h3>
+                        <div class="social-buttons">
+                            <a href="#" class="social-btn instagram">
+                                <span>📷</span> Instagram
+                            </a>
+                            <a href="#" class="social-btn tiktok">
+                                <span>🎵</span> TikTok
+                            </a>
+                            <a href="#" class="social-btn shopee">
+                                <span>🛒</span> Shopee
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="faq-section">
+                <h2 class="section-title">Pertanyaan Umum</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>Bagaimana cara memesan?</h3>
+                        <p>Anda bisa memesan melalui website kami dengan menambahkan produk ke keranjang, atau langsung chat via WhatsApp untuk pemesanan lebih cepat.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Berapa lama pengiriman?</h3>
+                        <p>Pengiriman biasanya memakan waktu 2-5 hari kerja tergantung lokasi Anda. Kami menggunakan jasa ekspedisi terpercaya.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Apakah bisa retur/tukar barang?</h3>
+                        <p>Ya, kami menerima retur/tukar barang dalam 7 hari setelah barang diterima dengan syarat dan ketentuan yang berlaku.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Metode pembayaran apa saja yang tersedia?</h3>
+                        <p>Kami menerima transfer bank, e-wallet (GoPay, OVO, Dana), dan COD untuk area tertentu.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Pink Boutique</h3>
+                    <p>Menemani perempuan tampil percaya diri dengan pakaian yang trending dan terjangkau</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">Tentang Kami</a></li>
+                        <li><a href="contact.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Hubungi Kami</h4>
+                    <ul>
+                        <li>📧 hello@pinkboutique.com</li>
+                        <li>📱 +62 812-3456-7890</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">TikTok</a>
+                        <a href="#" class="social-link">Shopee</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Pink Boutique. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
